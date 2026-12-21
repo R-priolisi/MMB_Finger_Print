@@ -1,0 +1,58 @@
+% =====================================================================
+% preambolo.tex - pacchetti e comandi condivisi da tutto il report
+% Modificare solo d'accordo con gli altri: vale per tutte le parti.
+% =====================================================================
+
+% --- Lingua e codifica ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% --- Pagina ---
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% --- Matematica ---
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{bm}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker = {,}}
+
+% --- Figure e tabelle ---
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{float}
+\graphicspath{{figure/}{../figure/}}
+
+% --- Colori, link, riferimenti ---
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[italian]{cleveref}
+
+% --- Bibliografia ---
+\usepackage[backend=biber, style=numeric-comp, sorting=none]{biblatex}
+\addbibresource{bibliografia.bib}
+
+% --- Compilazione separata delle parti ---
+% Ogni file in sezioni/ si compila anche da solo (vedi README).
+\usepackage{subfiles}
+
+% --- Note di lavoro (da togliere prima della consegna) ---
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+
+% --- Comandi per le grandezze del modello ---
+% Usateli al posto di scrivere a mano, così la notazione resta uguale ovunque.
+\newcommand{\uu}{u_1}                       % prima specie
+\newcommand{\vv}{u_2}                       % seconda specie
+\newcommand{\ueq}{(u_1, u_2)_0}             % equilibrio omogeneo
+\newcommand{\Dr}{d}                          % rapporto dei coefficienti di diffusione
+\newcommand{\lap}{\nabla^2}                  % laplaciano
+\newcommand{\lapS}{\nabla_{\Gamma}^2}        % laplaciano sulla superficie
+\newcommand{\vel}{\mathbf{v}}                % velocita' della superficie
+\newcommand{\nor}{\mathbf{N}}                % normale uscente
+\newcommand{\dd}{\,\mathrm{d}}               % differenziale
+\newcommand{\pder}[2]{\frac{\partial #1}{\partial #2}}

@@ -1,0 +1,45 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Introduzione}
+\label{sec:introduzione}
+
+% Parte comune: da scrivere insieme.
+
+\subsection{Contesto biologico}
+\label{sec:intro-biologia}
+\todo{Formazione delle creste primarie tra la 10a e la 19a settimana; cuscinetti volari;
+tipi di disegno (vortice, ansa, arco) e minuzie.}
+
+\subsection{Modelli proposti in letteratura}
+\label{sec:intro-letteratura}
+\todo{Ipotesi meccanica di K\"ucken e Newell~\cite{kucken2005, kucken2007} contro
+ipotesi biochimica di Garz\'on-Alvarado e Ram\'irez Martinez~\cite{garzon2011}.}
+
+\subsection{Il modello di reazione-diffusione}
+\label{sec:intro-modello}
+
+Seguendo~\cite{garzon2011}, consideriamo due specie chimiche $\uu$ e $\vv$ che evolvono secondo
+\begin{equation}
+\label{eq:rd}
+\begin{aligned}
+\pder{\uu}{t} &= \lap \uu + \gamma\, f(\uu, \vv), \\
+\pder{\vv}{t} &= \Dr\, \lap \vv + \gamma\, g(\uu, \vv),
+\end{aligned}
+\end{equation}
+con la cinetica della glicolisi
+\begin{equation}
+\label{eq:glicolisi}
+f(\uu, \vv) = \delta - \kappa \uu - \uu \vv^2, \qquad
+g(\uu, \vv) = \kappa \uu + \uu \vv^2 - \vv .
+\end{equation}
+L'equilibrio omogeneo \`e $\ueq = \bigl(\delta/(\kappa + \delta^2),\, \delta\bigr)$.
+
+\todo{Condizioni di Turing e verifica per i parametri scelti; banda dei numeri d'onda instabili.}
+
+\subsection{Obiettivi e struttura del report}
+\label{sec:intro-struttura}
+\todo{Sezione~\ref{sec:parte1}: dominio fisso. Sezione~\ref{sec:parte2}: crescita isotropa.
+Sezione~\ref{sec:parte3}: crescita anisotropa.}
+
+\end{document}

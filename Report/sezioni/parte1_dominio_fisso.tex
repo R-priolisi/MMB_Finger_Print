@@ -1,0 +1,64 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+% =====================================================================
+% PARTE 1 - Reazione-diffusione su dominio fisso
+% Autore: Nome Cognome 1
+% Modello COMSOL: RD_Dominio_Fisso.mph
+% Figure in: figure/parte1/
+% Etichette: usare il prefisso p1: (es. \label{fig:p1:pattern})
+% =====================================================================
+
+\section{Reazione-diffusione su dominio fisso}
+\label{sec:parte1}
+
+\subsection{Formulazione}
+\label{sec:p1:formulazione}
+\todo{Equazioni sulla superficie (laplaciano di Laplace-Beltrami), condizioni al bordo.}
+
+\subsection{Implementazione in COMSOL}
+\label{sec:p1:comsol}
+
+\subsubsection{Geometria e mesh}
+\todo{Cilindro + calotta, misure, tipo e dimensione degli elementi.}
+
+\subsubsection{Parametri e condizioni iniziali}
+\begin{table}[H]
+\centering
+\caption{Parametri usati nelle simulazioni su dominio fisso.}
+\label{tab:p1:parametri}
+\begin{tabular}{lll}
+\toprule
+Parametro & Valore & Significato \\
+\midrule
+$\Dr$      & \todo{} & rapporto dei coefficienti di diffusione \\
+$\delta$   & \todo{} & parametro cinetico \\
+$\kappa$   & \todo{} & parametro cinetico \\
+$\gamma$   & \todo{} & scala della reazione \\
+$\varepsilon$ & \todo{} & ampiezza del rumore iniziale \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Solutore}
+\todo{Studio tempo-dipendente, BDF, tolleranze, tempo finale.}
+
+\subsection{Risultati}
+\label{sec:p1:risultati}
+
+% Esempio di figura (decommentare quando c'e' l'immagine):
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=0.6\textwidth]{parte1/pattern_finale.png}
+%   \caption{Concentrazione $\vv$ al tempo finale.}
+%   \label{fig:p1:pattern}
+% \end{figure}
+
+\todo{Evoluzione temporale, distanza tra le creste confrontata con la teoria,
+effetto dei parametri e del seed.}
+
+\subsection{Discussione}
+\label{sec:p1:discussione}
+\todo{}
+
+\end{document}
