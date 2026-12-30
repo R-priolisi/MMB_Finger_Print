@@ -1,0 +1,39 @@
+% =====================================================================
+% main.tex - documento principale
+% Compilare questo file per ottenere il report completo:
+%   pdflatex main -> biber main -> pdflatex main -> pdflatex main
+% =====================================================================
+\documentclass[11pt, a4paper]{article}
+
+\input{preamble.tex}
+
+\title{Formazione delle impronte digitali\\
+       con un modello di reazione-diffusione su domini in crescita}
+\author{Nome Cognome 1 \and Nome Cognome 2 \and Nome Cognome 3}
+\date{Modelli Matematici per la Biomedicina --- A.A. 2026/2027}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\todo{Abstract: 10--15 righe, da scrivere alla fine.}
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% --- Parte comune ---
+\subfile{sezioni/introduzione}
+
+% --- Le tre parti ---
+\subfile{sezioni/parte1_dominio_fisso}
+\subfile{sezioni/parte2_crescita_isotropa}
+\subfile{sezioni/parte3_crescita_anisotropa}
+
+% --- Parte comune ---
+\subfile{sezioni/conclusioni}
+
+\printbibliography[heading=bibintoc, title={Bibliografia}]
+
+\end{document}

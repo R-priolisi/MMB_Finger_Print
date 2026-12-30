@@ -1,0 +1,38 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+% =====================================================================
+% PARTE 2 - Dominio mobile, crescita isotropa
+% Autore: Nome Cognome 2
+% Modello COMSOL: Dominio_Mobile_crescita_isotropa.mph
+% Figure in: figure/parte2/
+% Etichette: usare il prefisso p2: (es. \label{fig:p2:rilievo})
+% =====================================================================
+
+\section{Dominio in crescita: caso isotropo}
+\label{sec:parte2}
+
+\subsection{Formulazione}
+\label{sec:p2:formulazione}
+
+La superficie $S$ si sposta lungo la normale con velocit\`a proporzionale a $\vv$~\cite{garzon2011}:
+\begin{equation}
+\label{eq:p2:crescita}
+\frac{\dd S}{\dd t} = K\, \vv\, \nor .
+\end{equation}
+\todo{Termine di trasporto e diluizione $\nabla\cdot(u_i \vel)$; eventuale scelta $K(\vv - \vv^0)$
+per evitare il gonfiamento globale.}
+
+\subsection{Implementazione in COMSOL}
+\label{sec:p2:comsol}
+\todo{Deformed Geometry / Moving Mesh, frame delle equazioni, qualit\`a della mesh, remeshing.}
+
+\subsection{Risultati}
+\label{sec:p2:risultati}
+\todo{Rilievo nel tempo (analogo della Fig.~5 di~\cite{garzon2011}), confronto con la Sezione~\ref{sec:parte1}.}
+
+\subsection{Discussione}
+\label{sec:p2:discussione}
+\todo{}
+
+\end{document}
